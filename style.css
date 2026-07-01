@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+section{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position : relative;
+}
+.hero{
+    background-image: url("hero.jpg");
+}
+.beans{
+    background-image: url("beans.jfif");
+}
+.roasting{
+    background-image: url("roasting.jpg");
+}
+.brewing{
+    background-image: url("brewing.jfif");
+}
+.enjoy{
+    background-image: url("enjoy.jfif");
+}
+h1{
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+h2{
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+p{
+    font-size: 1.2rem;
+    max-width: 600px;
+    line-height: 1.6;
+}
+.overlay{
+    position:absolute;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.35);
+}
+h1,h2,p,.scroll{
+    position:relative;
+    z-index:2;
+}
